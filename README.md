@@ -120,6 +120,14 @@ This tool is completely free because we believe everyone should have access to q
 For questions, suggestions, or support, please contact:
 **Email**: rajakrishgo@outlook.com
 
+## Support
+
+Thank you for using this project! If you find it helpful and would like to support my work, kindly consider buying me a coffee. Your support is greatly appreciated!
+
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/saffronstudios)
+
+**Support Link**: https://buymeacoffee.com/saffronstudios
+
 ## Contributions
 
 Contributions are welcome! Please submit pull requests or create issues for improvements.
