@@ -31,8 +31,8 @@ Interview Coach AI is a **completely free** and **open-source** interview prepar
 
 ```bash
 # Clone or download the project
-git clone https://github.com/yourusername/interview-coach-ai.git
-cd interview-coach-ai
+git clone https://github.com/rajakrsna/AI-Interview-Coach-.git
+cd AI-Interview-Coach-
 
 # Run the setup script (creates virtual environment and installs dependencies)
 python run.py
@@ -43,8 +43,8 @@ python run.py
 1. **Clone the Repository**:
 
    ```sh
-   git clone https://github.com/yourusername/interview-coach-ai.git
-   cd interview-coach-ai
+   git clone https://github.com/rajakrsna/AI-Interview-Coach-.git
+   cd AI-Interview-Coach-
    ```
 
 2. **Create Virtual Environment**:
