@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "interview-coach-ai"
+version = "1.0.0"
+description = "AI-powered interview preparation and coaching tool for ethical skill development"
+authors = ["Krishna M.R <rajakrishgo@outlook.com>"]
+readme = "README.md"
+packages = [ { include = "src" } ]
+license = "MIT"
+homepage = "https://github.com/yourusername/interview-coach-ai"
+repository = "https://github.com/yourusername/interview-coach-ai"
+keywords = ["interview", "ai", "coaching", "preparation", "practice"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+numpy = "^1.26.2"
+openai = "^1.3.3"
+loguru = "^0.7.2"
+sounddevice = "^0.4.6"
+soundfile = "^0.12.1"
+pysimplegui = "^4.60.5"
+python-dotenv = "^1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
